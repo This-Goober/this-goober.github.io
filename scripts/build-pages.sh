@@ -7,5 +7,5 @@ cd "$(dirname "$0")/.."
 output=dist/profile
 rm -rf "$output"
 mkdir -p "$output"
-cp index.html 404.html profile.css "$output/"
+cp index.html resume.html 404.html profile.css "$output/"
 cp -R profile-assets "$output/"
