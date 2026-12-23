@@ -243,27 +243,6 @@ h4 {
 
 .research-copy { display: grid; gap: 0.8rem; }
 
-.program-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem 1rem;
-  margin: 0.3rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.program-links a {
-  display: block;
-  padding-block: 0.35rem;
-  border-bottom: 2px solid var(--yellow);
-  font-size: 0.875rem;
-  text-decoration: none;
-}
-
-.program-links li:nth-child(3n + 2) a { border-color: var(--cyan); }
-.program-links li:nth-child(3n) a { border-color: var(--orange); }
-.program-links a:hover { text-decoration: underline; }
-
 .section-subheading { margin-top: clamp(2.5rem, 5vw, 4.25rem); }
 
 .work-list, .recording-list {
@@ -451,6 +430,29 @@ h4 {
 .honors-list dt { font-weight: 600; }
 
 .honors-list dd { margin: 0.15rem 0 0; }
+
+.honors-more {
+  margin-top: 1.5rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.honors-more summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.honors-more ul {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.honors-more a { font-weight: 500; }
 
 .mentorship-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
@@ -664,6 +666,17 @@ button.button {
 }
 
 .resume-list strong { color: var(--ink); }
+
+.resume-sublabel {
+  margin-top: 0.4rem;
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.resume-list-minor { font-size: 0.875rem; }
+
+.resume-repertoire { color: var(--muted); }
 
 @media (max-width: 37rem) {
   .resume-section { grid-template-columns: 1fr; }
